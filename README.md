@@ -1,16 +1,18 @@
 # Mukund Soni
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=mukunds0ni&label=Profile%20views&color=0e75b6&style=flat" alt="mukunds0ni" /> </p>
 
-![Header](https://user-images.githubusercontent.com/0000000/placeholder.png)
+<a href="https://dev.to/https://mukundis.online/about/" target="blank"></a>
 
-> _"Coding is my superpower; GitHub is my cape."_
+> _"Coding is my superpower; Web3 is my universe, and GitHub is my cape."_
 
-Hi there! 👋 I'm Mukund Soni, a tech enthusiast who loves building Web3 infrastructures, dabbling in AI, and creating scalable and secure applications. With a background in Computer Science (and a sparkling CGPA of 9.0/10), I've been exploring the cutting edge of blockchain, machine learning, and full-stack development. 💻
+Hi there! 👋 I'm Mukund Soni, a tech enthusiast who thrives at the intersection of Web3, AI, and scalable application development. With a solid foundation in Computer Science (CGPA: 9.0/10), I’m dedicated to creating transformative solutions in blockchain, decentralized applications, and full-stack systems. 💻
 
 ---
 
 ## 👨‍💻 About Me
 
 - 🚀 **Frontend Wizard**: Crafted sleek dashboards, Web3 tools, and user-friendly applications.
+- 🛠️ **Web3 Supremacist**: Transforming complex blockchain ideas into user.
 - 🧠 **AI Explorer**: Leveraging LLMs and PyTorch to develop intelligent solutions.
 - 🔐 **Security Advocate**: Identifying vulnerabilities like a tech Sherlock Holmes.
 - 🎨 **Side Hustler**: A numerologist’s dream app developer.
@@ -64,7 +66,5 @@ Hi there! 👋 I'm Mukund Soni, a tech enthusiast who loves building Web3 infras
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/mukundS0ni) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MukundSoni08) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC5nvw3w7TG-RgZ3nQJLJ6xg)
 
 ---
-
-![Footer](https://user-images.githubusercontent.com/0000000/placeholder-footer.png)
 
 > "Code like nobody's watching, but commit like everyone is." 😄
