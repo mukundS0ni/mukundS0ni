@@ -27,7 +27,7 @@ Hi there! 👋 I'm Mukund Soni, a tech enthusiast who thrives at the intersectio
 
 **Frameworks & Tools:**
 - React, FastAPI, Flask
-- Next.js, TailwindCSS, Postman
+- Next.js, Svelte, Vue, TailwindCSS, Postman, Web3
 
 **Languages:** Python, JavaScript, TypeScript, SQL, and more.
 
