@@ -1,69 +1,77 @@
 # Mukund Soni
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mukunds0ni&label=Profile%20views&color=0e75b6&style=flat" alt="mukunds0ni" /> </p>
 
-<a href="https://dev.to/https://mukundis.online/about/" target="blank"></a>
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mukunds0ni&label=Profile%20views&color=0e75b6&style=flat" alt="mukunds0ni" />
+  <a href="https://mukundis.online" target="_blank"><img src="https://img.shields.io/badge/Portfolio-mukundis.online-0e75b6?style=flat&logo=google-chrome&logoColor=white" alt="mukundis.online" /></a>
+</p>
 
-> _"Coding is my superpower; Web3 is my universe, and GitHub is my cape."_
+> _"Full-Stack Engineer (Node.js & Angular) | AWS Cloud Architect | Former Co-Founder & Head of Technology"_
 
-Hi there! 👋 I'm Mukund Soni, a tech enthusiast who thrives at the intersection of Web3, AI, and scalable application development. With a solid foundation in Computer Science (CGPA: 9.0/10), I’m dedicated to creating transformative solutions in blockchain, decentralized applications, and full-stack systems. 💻
+Hi there! 👋 I'm **Mukund Soni**, a Full-Stack Software Engineer and Cloud Architect with **4+ years of experience** designing scalable **Node.js** microservices, enterprise **Angular & TypeScript** SPAs, and fault-tolerant **AWS** cloud infrastructure. Previously **Co-Founder & Head of Technology at Optcl** and **Frontend & Full-Stack Developer at Powerloom Protocol** (shipping asynchronously across IST & CET European teams), backed by a B.Tech in Computer Science (**CGPA: 9.0/10**, **2x GATE Qualified**). 💻
+
+🌐 **Website & Resume:** [mukundis.online](https://mukundis.online)
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🚀 **Frontend Wizard**: Crafted sleek dashboards, Web3 tools, and user-friendly applications.
-- 🛠️ **Web3 Supremacist**: Transforming complex blockchain ideas into user.
-- 🧠 **AI Explorer**: Leveraging LLMs and PyTorch to develop intelligent solutions.
-- 🔐 **Security Advocate**: Identifying vulnerabilities like a tech Sherlock Holmes.
-- 🎨 **Side Hustler**: A numerologist’s dream app developer.
+- 🚀 **Full-Stack & Frontend Architect**: Building modular **Angular (v15–18+, Signals, RxJS)** SPAs, Next.js/React apps, and scalable **Node.js (Express/NestJS)** REST & WebSocket services.
+- ☁️ **AWS Cloud & DevOps**: Provisioning production workloads across **EC2, S3, Lambda, RDS PostgreSQL, DynamoDB, API Gateway, IAM, VPC, CloudWatch**, Docker, and GitHub Actions CI/CD.
+- 🌍 **Startup & Async Leadership**: Co-founded **Optcl** (`Optcl.io`) and collaborated with distributed European teams at **Powerloom Protocol** via technical RFCs.
+- 🧠 **AI & Automation**: Orchestrating **Mistral LLM** and **PyTorch** workflows for multilingual media pipelines and real-time computer vision.
+- 🔐 **Security & CS Core**: Experience with enterprise cloud IAM & vulnerability detection (BirlaSoft) and strong foundations in DSA & System Design (**2x GATE Qualified**).
 
-> When I’m not coding, you can find me debugging life’s mysteries or hunting for the perfect chai. ☕
-
----
-
-## ⚡ My Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Blockchain](https://img.shields.io/badge/Blockchain-121D33?style=flat&logo=blockchain-dot-com&logoColor=white)
-
-**Frameworks & Tools:**
-- React, FastAPI, Flask
-- Next.js, Svelte, Vue, TailwindCSS, Postman, Web3
-
-**Languages:** Python, JavaScript, TypeScript, SQL, and more.
+> When I’m not architecting backends or tuning cloud infra, you can find me debugging life’s mysteries or hunting for the perfect chai. ☕
 
 ---
 
-## 🏆 Achievements
+## ⚡ Tech Stack
 
-- Cracked the GATE exam (twice, because why not?).
-- Technical reviewer for "My First Mobile App for Students"—made it smarter than its title. 📚
-- Built an **AI news anchor** in 8 Indian languages. _Yes, my AI knows more languages than I do._
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+
+- **Backend & Node.js:** Node.js, Express.js, NestJS, TypeScript, RESTful APIs, WebSockets, Microservices, FastAPI, Flask, JWT/RBAC
+- **Frontend & Angular:** Angular (v15–18+, Standalone Components, Signals), RxJS, TypeScript, JavaScript (ES6+), HTML5/CSS3, TailwindCSS, Next.js, React, React Native
+- **AWS & Cloud DevOps:** AWS (EC2, Lambda, S3, RDS, DynamoDB, API Gateway, IAM, VPC, CloudWatch, CloudFront), Docker, GitHub Actions CI/CD, GCP, Azure
+- **Databases & Languages:** PostgreSQL, MySQL, MongoDB, TypeScript, JavaScript, Python, C/C++, SQL, Git, Postman
 
 ---
 
-## 💡 Projects
+## 🏆 Achievements & Honors
 
-### [Samachar AI](https://github.com/mukundS0ni)
-- **Tech:** Python, LLMs, PyTorch
-- 📺 Created a video-making AI to revolutionize news delivery on YouTube. Supports 8 Indian languages.
+- Qualified the **GATE Exam twice** (pre-final and final years of B.Tech in Computer Science).
+- Technical reviewer for the published book *"My First Mobile App for Students"* by Zaid Kamil. 📚
+- Built **Samachar AI**, an automated cloud news anchor across **8 Indian languages**. _Yes, my AI knows more languages than I do._
+- **IRD Contest Winner**, **Google KickStart (2021, 2022)**, **Google HashCode (2021, 2022)**, and **Executive Letter of Recommendation** from Nonceblox.
 
-### [Hotel Booking System](https://hotel-haveli.vercel.app/)
-- **Tech:** Next.js, TailwindCSS, TypeScript
-- 🏨 Built a secure and user-friendly room-booking site.
+---
 
-### [ASL Recognition App](https://github.com/mukuRepo/ASLRecognition_Application_Android)
-- **Tech:** TensorFlow, Android, Java
-- 🤟 Enabled real-time American Sign Language recognition.
+## 💡 Highlighted Projects
 
-### [Blind Assistance Application](https://github.com/mukuRepo)
-- **Tech:** PyTorch, GPS, TTS
-- 👁️ Empowered visually impaired users with cutting-edge CV and UX tools.
+### [Optcl.io — Kiosk Telemetry & Cloud Platform](https://mukundis.online)
+- **Tech:** Node.js, Angular, TypeScript, AWS (EC2, S3, Lambda, RDS), WebSockets, PostgreSQL
+- 🖥️ Built end-to-end display kiosk orchestration with Node.js WebSocket telemetry endpoints, Angular/RxJS monitoring dashboards, S3 media delivery, and RDS PostgreSQL storage.
+
+### [Powerloom Dashboard & Prediction Markets](https://github.com/mukundS0ni)
+- **Tech:** TypeScript, Node.js, WebSockets, TailwindCSS, Real-Time Telemetry
+- 📊 Built the OCP token launch platform, POP staking incentive workflows, Generative Prediction Markets (GPM), and Snapshotter node monitoring dashboard.
+
+### [Hotel Booking & Payment Platform](https://hotel-haveli.vercel.app/)
+- **Tech:** Node.js, TypeScript, Strapi CMS, Stripe API, AWS S3
+- 🏨 Developed a full-stack reservation system with Node.js/Strapi headless CMS inventory APIs, dynamic room filtering, Stripe payment webhooks, and cloud asset storage.
+
+### [Samachar AI — Cloud Media Automation](https://github.com/mukundS0ni)
+- **Tech:** Python, Node.js, Cloud Storage, Mistral LLM, PyTorch
+- 📺 Engineered a scheduled cloud pipeline automating multilingual news summarization, speech synthesis, video rendering, and YouTube publishing across 8 Indian languages.
+
+### [ASL Recognition App](https://github.com/mukuRepo/ASLRecognition_Application_Android) & [Blind Assistance System](https://github.com/mukuRepo)
+- **Tech:** TensorFlow, PyTorch, Android, Java, GPS, TTS
+- 🤟 Real-time American Sign Language recognition on Android and spatial computer-vision assistance for visually impaired users.
 
 ---
 
 ## 🌍 Let's Connect
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/mukundS0ni) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/MukundSoni08) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC5nvw3w7TG-RgZ3nQJLJ6xg)
+[![Website](https://img.shields.io/badge/Website-mukundis.online-0e75b6?style=flat&logo=google-chrome&logoColor=white)](https://mukundis.online) [![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/mukundS0ni) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukundx/) [![Email](https://img.shields.io/badge/Email-mukundsoni08%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mukundsoni08@gmail.com) [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UC5nvw3w7TG-RgZ3nQJLJ6xg)
 
 ---
 
