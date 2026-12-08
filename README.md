@@ -27,12 +27,12 @@ Hi there! 👋 I'm **Mukund Soni**, a Full-Stack Software Engineer and Cloud Arc
 
 ## ⚡ Tech Stack
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 - **Backend & Node.js:** Node.js, Express.js, NestJS, TypeScript, RESTful APIs, WebSockets, Microservices, FastAPI, Flask, JWT/RBAC
 - **Frontend & Angular:** Angular (v15–18+, Standalone Components, Signals), RxJS, TypeScript, JavaScript (ES6+), HTML5/CSS3, TailwindCSS, Next.js, React, React Native
 - **AWS & Cloud DevOps:** AWS (EC2, Lambda, S3, RDS, DynamoDB, API Gateway, IAM, VPC, CloudWatch, CloudFront), Docker, GitHub Actions CI/CD, GCP, Azure
-- **Databases & Languages:** PostgreSQL, MySQL, MongoDB, TypeScript, JavaScript, Python, C/C++, SQL, Git, Postman
+- **Databases & Languages:** PostgreSQL, MySQL, MongoDB, TypeScript, JavaScript, Python, Java, C/C++, SQL, Git, Postman
 
 ---
 
